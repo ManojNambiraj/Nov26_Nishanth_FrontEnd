@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* .parent{
+            display: grid;
+            grid-template-columns: repeat(3, minmax(200px, 1fr));
+            grid-template-rows: 1fr 2fr 1fr auto;
+            gap: 20px;
+        }
+
+        .para{
+            background-color: aqua;
+            padding: 1em;
+        } */
+    
+        /* .parents{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: 200px 200px 200px;
+            gap: 10px;
+            grid-auto-flow: row;
+            align-items: end;
+        } */
+
+        /* .box{
+            background-color: aqua;
+            font-size: 2em;
+            display: grid;
+            justify-content: center;
+            align-items: center;
+        } */
+
+        /* .box1{ */
+            /* grid-column-start: 1;
+            grid-column-end: 3; */
+            /* grid-column: span 2; */
+        /* }
+
+        .box2{
+            grid-row: span 2;
+        } */
+
+        .layout{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 10vh 80vh 10vh;
+            grid-template-areas:  
+            "h h h"
+            "s1 m s2"
+            "f f f";
+        }
+
+        .layout > div{
+            border: 1px solid;
+            background-color: pink;
+            font-size: 1.5em;
+            padding: 10px;
+
+            display: grid;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .Header{
+            grid-area: h;
+        }
+
+        .Footer{
+            grid-area: f;
+        }
+
+        .sidebar1{
+            grid-area: s1;
+        }
+        .sidebar2{
+            grid-area: s2;
+        }
+    </style>
+</head>
+<body>
+    <!-- <div class="parent">
+        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad facere provident dolor earum non, sit aspernatur eaque labore repudiandae beatae, qui iure. Doloremque voluptatem delectus ducimus, asperiores placeat quod eaque.</p>
+        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad facere provident dolor earum non, sit aspernatur eaque labore repudiandae beatae, qui iure. Doloremque voluptatem delectus ducimus, asperiores placeat quod eaque.</p>
+        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad facere provident dolor earum non, sit aspernatur eaque labore repudiandae beatae, qui iure. Doloremque voluptatem delectus ducimus, asperiores placeat quod eaque.</p>
+        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad facere provident dolor earum non, sit aspernatur eaque labore repudiandae beatae, qui iure. Doloremque voluptatem delectus ducimus, asperiores placeat quod eaque.</p>
+        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad facere provident dolor earum non, sit aspernatur eaque labore repudiandae beatae, qui iure. Doloremque voluptatem delectus ducimus, asperiores placeat quod eaque.</p>
+        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad facere provident dolor earum non, sit aspernatur eaque labore repudiandae beatae, qui iure. Doloremque voluptatem delectus ducimus, asperiores placeat quod eaque.</p>
+        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad facere provident dolor earum non, sit aspernatur eaque labore repudiandae beatae, qui iure. Doloremque voluptatem delectus ducimus, asperiores placeat quod eaque.</p>
+        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad facere provident dolor earum non, sit aspernatur eaque labore repudiandae beatae, qui iure. Doloremque voluptatem delectus ducimus, asperiores placeat quod eaque.</p>
+        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad facere provident dolor earum non, sit aspernatur eaque labore repudiandae beatae, qui iure. Doloremque voluptatem delectus ducimus, asperiores placeat quod eaque.</p>
+        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad facere provident dolor earum non, sit aspernatur eaque labore repudiandae beatae, qui iure. Doloremque voluptatem delectus ducimus, asperiores placeat quod eaque.</p>
+    </div> -->
+
+    <!-- <div class="parents">
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+        <div class="box box4">4</div>
+        <div class="box box5">5</div>
+        <div class="box box6">6</div>
+        <div class="box box7">7</div>
+    </div> -->
+
+    <div class="layout">
+        <div class="Header">Header</div>
+        <div class="sidebar1">sidebar1</div>
+        <div class="Main">Main</div>
+        <div class="sidebar2">sidebar2</div>
+        <div class="Footer">Footer</div>
+    </div>
+</body>
+</html>
