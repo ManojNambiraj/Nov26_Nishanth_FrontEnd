@@ -76,14 +76,88 @@
                 //     console.log("Not Eligible");
                 // }
 
+        // switch case
 
-            // swtich case
+            // let day = 3
+
+            // switch (day) {
+            //     case "Monday":
+            //         console.log("It's a Monday");
+            //         break;
+            //     case 2:
+            //         console.log("It's a Tuesday");
+            //         break;
+            //     case 3:
+            //         console.log("It's a Wednesday");
+            //         break;
+            //     case 4:
+            //         console.log("It's a Thursday");
+            //         break;
+            //     case 5:
+            //         console.log("It's a Friday");
+            //         break;
+            //     case 6:
+            //         console.log("It's a Saturday");
+            //         break;
+            //     default:
+            //         console.log("Happy weekend");              
+            // }             
 
     // 2. Looping stmts
             // for loop
+
+                // for(let i = 1; i <= 10; i++){
+                //     console.log(i);
+                // }
+
+                // for(let i = 10; i >= 1; i--){
+                //     console.log(i);
+                // }
+        
             // while loop
+
+                // let i = 1;
+
+                // while (i <= 10) {
+                //     console.log(i);
+                //     i++;
+                // }
+
             // do while loop
+
+                // let i = 1;
+
+                // do {
+                //   console.log(i);
+                //   i++;
+                // } while (i <= 10);            
 
     // 3. Jumping stmts
             // break
+
+                // let i = 1;
+
+                // while (i <= 5) {
+
+                //     if(i == 4){
+                //         break;
+                //     }
+
+                //     console.log(i);
+                //     i++;
+                // }
+
             // continue
+
+                // let i = 0;
+
+                // while (i < 5) {
+
+                //     i++;
+
+                //     if (i == 4) {
+                //         continue;
+                //     }
+
+                //     console.log(i);
+                // }
