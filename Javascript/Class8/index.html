@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- <button onclick="demo()">Click</button> -->
+    <!-- <button on onmouseout="out()" onmouseover="handle()" ondblclick="demo()">Click</button>
+
+    <h1 id="Heading"></h1> -->
+
+    <!-- <label for="Username">Username</label>
+    <input type="number" id="Username" onchange="handleChange(event)" name="age" value="23"> -->
+
+    <label for="Amount">Amount</label>
+    <input type="number" onchange="handleAmount(event)">
+    <span style="color: red;" id="error"></span>
+
+    <br>
+
+    <button onclick="handleDeposite()">Deposite</button>
+    <button onclick="handleWithdraw()">Withdraw</button>
+
+    <h4>BankBalance: <span id="display">0</span></h4>
+
+    <script src="script.js"></script>
+</body>
+</html>
